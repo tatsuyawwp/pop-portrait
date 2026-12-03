@@ -1,12 +1,30 @@
 // i18n + order buttons for the static shop page. No tracking, no cookies.
 const T = {
   ja: {
-    h1: "うちの子を、飾れるアートに",
-    lead: "ペットの写真を1枚送って、絵柄を選ぶだけ。ポップ・浮世絵風・水彩風のアートにして、印刷できる高解像度のデータを2〜3日でお届けします。",
+    h1: "大切な人も、うちの子も。\n飾れるアートに",
+    lead: "大切な家族や愛するペット、お世話になった恩師や友人などの写真を承ります。写真を1枚送って、絵柄を選ぶだけ。ポップ・浮世絵風・水彩風のアートにして、印刷できる高解像度のデータを2〜3日でお届けします。",
     cta: "注文する",
+    hero_cap: "運営者の自画像（浮世絵風）。写真1枚から作って、家の壁に飾っています。",
+    uses_h: "こんな写真を承ります",
+    u1_h: "大切な家族",
+    u1: "亡くなった家族を偲ぶ1枚に。お気に入りの写真を、その人らしいアートに。",
+    u4_h: "恩師や友人",
+    u4: "お世話になった人を、いつでも思い出せる場所に。",
+    u2_h: "自分で選ぶ生前遺影",
+    u2: "元気なうちに、自分らしい1枚を選んでおく。",
+    u3_h: "愛するペット",
+    u3: "亡くなった子の供養にも、元気な子の記念にも。",
+    story_h: "遺影が、昔から少し怖かった",
+    story1: "日本の家には、亡くなった人の顔写真を飾る文化があります。黒い額縁に入った、あの写真です。私は昔から、それが少し怖くて苦手でした。",
+    story2: "今はおしゃれな家も増えて、そういう部屋に黒い額縁の遺影を飾る人はあまりいません。大切な人なのに、飾る場所がない。それがずっと引っかかっていました。",
+    story3: "飼っていたトカゲが亡くなったとき、外を眺めるのが好きだった姿を自分で描いて、アクリル板に印刷しました。ポップな絵にしたら怖さはまったくなく、今も棚の上で外を見ています。",
+    story4: "家の壁には、自分の顔を浮世絵風にしたアートも飾っています。おかしな顔をしていて、見るたびに笑ってしまう1枚です。",
+    story5: "写真のままでは飾れなくても、アートにすれば飾れる。毎日目に入る場所で、その人やその子を思い出せる。そう思って、このサービスを始めました。",
+    sign: "SNAPE & Co.　渡邉達也",
+    story_cap: "亡くなったトカゲの絵（運営者の手描き）。このサービスのアートは、手描きではなくAIで作ります。",
+    styles_h: "絵柄は3つ",
     s_pop: "ポップ", s_ukiyoe: "浮世絵風", s_watercolor: "水彩風",
     before: "← この写真1枚から、上の3枚を作りました（見本はフリー素材の猫の写真です）。",
-    room: "黒い額縁ではなく、リビングに飾れる明るい1枚に。アクリル板やキャンバスに印刷して飾れます（画像は合成のイメージです）。",
     how_h: "流れ",
     how1: "下のボタンから絵柄を選んでお支払いください。",
     how2: "お支払いの後に表示される宛先へ、写真をメールで送ってください。",
@@ -19,6 +37,7 @@ const T = {
     pay: "絵柄を選んで支払う",
     pay_note: "お支払いはStripeの画面で行います。カード番号は当店には届きません。",
     photo_h: "写真のコツ",
+    photo0: "その人・その子らしい表情の写真（笑った顔、おどけた顔も歓迎です）",
     photo1: "顔が大きく、ピントが合っている写真",
     photo2: "明るい場所で撮った写真（暗い写真は色が崩れます）",
     photo3: "ご自身で撮った写真、または使ってよい写真",
@@ -33,12 +52,30 @@ const T = {
     price: "¥3,000（税込）",
   },
   en: {
-    h1: "Your pet, as art you'll want on the wall",
-    lead: "Send one photo and pick a style: pop art, ukiyo-e or watercolor. You get a high-resolution file, ready to print, in 2-3 days.",
+    h1: "The people and pets you love,\nas art for your wall",
+    lead: "Your family, a pet you love, a teacher or friend who meant a lot: we make art from their photo. Send one photo and pick a style: pop art, ukiyo-e or watercolor. You get a high-resolution file, ready to print, in 2-3 days.",
     cta: "Order",
+    hero_cap: "The founder's own portrait, ukiyo-e style, made from one photo. It hangs on the wall at home.",
+    uses_h: "Whose photo?",
+    u1_h: "Family",
+    u1: "Remember someone you miss with a favourite photo, as art that feels like them.",
+    u4_h: "A teacher or friend",
+    u4: "Keep someone who mattered where you'll see them.",
+    u2_h: "Your own portrait, chosen now",
+    u2: "Pick the picture you'd like to be remembered by, while you're here to choose.",
+    u3_h: "A pet you love",
+    u3: "For the ones who are gone and the ones still with you.",
+    story_h: "Memorial photos always scared me a little",
+    story1: "In Japan, many homes keep a photo of someone who has died: their face, in a black frame. I've always found those photos a little scary.",
+    story2: "Homes have changed. In a bright, modern room, few people hang a black-framed memorial photo. Someone you love, and nowhere to put them. That stayed with me.",
+    story3: "When my bearded dragon died, I drew it the way it loved to sit, looking outside, and had it printed on acrylic. As pop art there was nothing scary about it. It still sits on the shelf, looking out.",
+    story4: "On my wall there's also my own face, done ukiyo-e style. It's a silly face, and it makes me laugh every time I see it.",
+    story5: "A photo you can't bring yourself to hang can become art you want to see every day. That's why I started this.",
+    sign: "Tatsuya Watanabe, SNAPE & Co.",
+    story_cap: "My bearded dragon, hand-drawn by me. Our service makes the art with AI, not by hand.",
+    styles_h: "Three styles",
     s_pop: "Pop art", s_ukiyoe: "Ukiyo-e style", s_watercolor: "Watercolor",
     before: "← All three samples above were made from this one photo (a free stock photo of a cat).",
-    room: "Not a dark frame: a bright piece for the living room. Print it on an acrylic panel or canvas (mockup image).",
     how_h: "How it works",
     how1: "Pick a style and pay with the button below.",
     how2: "Email us your photo at the address shown after payment.",
@@ -51,6 +88,7 @@ const T = {
     pay: "Pick a style and pay",
     pay_note: "Payment is handled by Stripe. We never see your card number.",
     photo_h: "Photo tips",
+    photo0: "A face that looks like them: smiling or silly is welcome",
     photo1: "The face is large and in focus",
     photo2: "Taken in good light (dark photos lose colour)",
     photo3: "A photo you took or have permission to use",
@@ -74,8 +112,7 @@ function apply() {
   document.documentElement.lang = lang;
   document.querySelectorAll("[data-t]").forEach(el => { el.textContent = t[el.dataset.t] || ""; });
   document.querySelectorAll("[data-setlang]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.setlang === lang)));
-  const price = document.getElementById("price");
-  if (price) price.textContent = t.price;
+  document.querySelectorAll("#price, [data-price]").forEach(el => { el.textContent = t.price; });
   const pay = document.getElementById("pay");
   if (pay) {
     const link = lang === "ja" ? C.payLinkJPY : C.payLinkUSD;
