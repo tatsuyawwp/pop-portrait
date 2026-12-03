@@ -1,0 +1,118 @@
+[
+ {
+  "id": "01",
+  "kind": "person",
+  "style": "watercolor",
+  "before": "01-before.jpg",
+  "after": "01-after.jpg",
+  "caption_ja": "70代の女性・水彩風",
+  "caption_en": "Woman in her 70s, watercolor style",
+  "source": "AI生成の架空の人物"
+ },
+ {
+  "id": "02",
+  "kind": "person",
+  "style": "ukiyoe",
+  "before": "02-before.jpg",
+  "after": "02-after.jpg",
+  "caption_ja": "80代の男性（ハンチング帽）・浮世絵風",
+  "caption_en": "Man in his 80s with a flat cap, ukiyo-e style",
+  "source": "AI生成の架空の人物"
+ },
+ {
+  "id": "03",
+  "kind": "person",
+  "style": "pop",
+  "before": "03-before.jpg",
+  "after": "03-after.jpg",
+  "caption_ja": "60代の男性（おどけ顔）・ポップ",
+  "caption_en": "Man in his 60s pulling a funny face, pop style",
+  "source": "AI生成の架空の人物"
+ },
+ {
+  "id": "04",
+  "kind": "person",
+  "style": "pop",
+  "before": "04-before.jpg",
+  "after": "04-after.jpg",
+  "caption_ja": "50代の女性・ポップ",
+  "caption_en": "Woman in her 50s, pop style",
+  "source": "AI生成の架空の人物"
+ },
+ {
+  "id": "05",
+  "kind": "person",
+  "style": "ukiyoe",
+  "before": "05-before.jpg",
+  "after": "05-after.jpg",
+  "caption_ja": "70代の男性（メガネ）・浮世絵風",
+  "caption_en": "Man in his 70s with glasses, ukiyo-e style",
+  "source": "AI生成の架空の人物"
+ },
+ {
+  "id": "06",
+  "kind": "person",
+  "style": "watercolor",
+  "before": "06-before.jpg",
+  "after": "06-after.jpg",
+  "caption_ja": "60代後半の女性（海外）・水彩風",
+  "caption_en": "Woman in her late 60s, watercolor style",
+  "source": "AI生成の架空の人物"
+ },
+ {
+  "id": "07",
+  "kind": "pet",
+  "style": "ukiyoe-pet",
+  "before": "07-before.jpg",
+  "after": "07-after.jpg",
+  "caption_ja": "柴犬・浮世絵風",
+  "caption_en": "Shiba Inu, ukiyo-e style",
+  "source": {
+   "url": "https://commons.wikimedia.org/wiki/File:Christal_Yuen_2016_(Unsplash).jpg",
+   "author": "Christal Yuen (Unsplash, via Wikimedia Commons)",
+   "license": "CC0 1.0"
+  }
+ },
+ {
+  "id": "08",
+  "kind": "pet",
+  "style": "pop",
+  "before": "08-before.jpg",
+  "after": "08-after.jpg",
+  "caption_ja": "三毛猫（オッドアイ）・ポップ",
+  "caption_en": "Calico cat with odd eyes, pop style",
+  "source": {
+   "url": "https://commons.wikimedia.org/wiki/File:Calico_cat_with_Heterochromia_Blue-Green_eyes.jpg",
+   "author": "Quakerling (via Wikimedia Commons)",
+   "license": "CC0 1.0"
+  }
+ },
+ {
+  "id": "09",
+  "kind": "pet",
+  "style": "watercolor",
+  "before": "09-before.jpg",
+  "after": "09-after.jpg",
+  "caption_ja": "チワワ・水彩風",
+  "caption_en": "Chihuahua, watercolor style",
+  "source": {
+   "url": "https://commons.wikimedia.org/wiki/File:Alicia_Gauthier_2017_(Unsplash).jpg",
+   "author": "Alicia Gauthier (Unsplash, via Wikimedia Commons)",
+   "license": "CC0 1.0"
+  }
+ },
+ {
+  "id": "10",
+  "kind": "pet",
+  "style": "ukiyoe-pet",
+  "before": "10-before.jpg",
+  "after": "10-after.jpg",
+  "caption_ja": "セキセイインコ・浮世絵風",
+  "caption_en": "Budgerigar, ukiyo-e style",
+  "source": {
+   "url": "https://commons.wikimedia.org/wiki/File:Budgerigar.JPG",
+   "author": "Hibaby (via Wikimedia Commons)",
+   "license": "Public domain"
+  }
+ }
+]
