@@ -150,3 +150,12 @@ h2{word-break:auto-phrase}
 
 /* launch price condition, always next to the price */
 .price-note{margin:10px 0 0;font-size:.85rem;color:var(--muted)}
+
+/* US print orders, English page only */
+.prints{max-width:1120px;margin:0 auto;padding:80px 20px 0}
+.prints[hidden]{display:none}
+.prints p,.prints ul{max-width:38em}
+.prints h3{margin:28px 0 6px}
+.pr-list{margin:16px 0 0;padding-left:1.2em}
+.pr-list li{margin:8px 0;font-weight:700}
+.prints .notice{display:inline-block}

@@ -24,7 +24,7 @@ const T = {
     q6: "手描きですか？",
     a6: "いいえ。写真をもとにAIで描き、顔や形の崩れがないかを人が確認してからお渡しします。",
     q7: "印刷して届けてもらえますか？",
-    a7: "ご相談ください。アクリル板や、額縁に入れたアートプリントでのお届けを、サイズや仕上げをうかがって個別にお見積もりし、ご納得いただけたら印刷してお届けします。仕組みを準備中のため、通常よりお時間をいただく場合があります。",
+    a7: "はい。アクリル板（30cm角）に印刷して、ご自宅へお届けできます。下の「印刷してお届けします」をご覧ください。額縁入りなど、ほかの形はご相談ください。",
     story7: "写真のままでは飾りにくくても、アートにすれば堂々と飾れる。残す1枚を、自分で選んでおくこともできる。そう思って、このサービスを始めました。",
     story6: "このサービスを思いついたきっかけは、自分の顔を浮世絵風にしたこのアートです。たまたま家にあった黒い額縁に入れてみたら、遺影みたいだなと思いました。でも飾ってみると、少しも怖くない。こんな遺影があってもいいんじゃないか。昔から気になっていた遺影の怖さを、変えられるかもしれないと思いました。",
     q8: "お葬式で使えますか？",
@@ -89,7 +89,16 @@ const T = {
     t_3: "メールが届かない場合は迷惑メールフォルダもご確認ください。",
     back: "← トップへ",
     price: "¥3,300（税込）",
-    price_note: "オープン記念価格（国内外あわせて先着100組）。101組目からは¥5,500（税込）です。",
+    price_note: "オープン記念価格（日本のお客様、先着100組）。101組目からは¥5,500（税込）です。",
+    pr_h: "印刷してお届けします（アクリル板）",
+    pr_lead: "絵をアクリル板に印刷して、そのまま飾れる形でご自宅へお届けします。送料と、絵の画像データも含みます。",
+    pr_1: "アクリル板 30cm角・厚さ5mm：オープン記念価格 ¥11,800（税込）（101組目から ¥14,800）",
+    pr_note: "オープン記念価格は、画像データのご注文とあわせて、日本のお客様の先着100組です。",
+    pr_proof_h: "印刷の前にご確認いただきます",
+    pr_proof: "印刷の前に、完成した絵をメールでお送りします。ご承認いただくまでは、画像データと同じく、1回の作り直しと全額返金のお約束が使えます。ご承認の後に印刷します。それ以降は、お好みや、画面と実物の色の違いを理由とした作り直し・返金はできません。",
+    pr_damage: "届いた商品に破損・印刷の不良・ご注文との違いがあった場合は、お届けから7日以内に写真を添えてご連絡ください。無料で作り直してお送りします。",
+    pr_time: "ご承認から、通常1週間以内にお届けします。",
+    pr_soon: "印刷のご注文は、まもなく受付を始めます。",
   },
   en: {
     h1: "Memorial portraits,\nas art",
@@ -115,7 +124,7 @@ const T = {
     q6: "Is it hand-drawn?",
     a6: "No. It is drawn from your photo with AI, and a person checks it before delivery.",
     q7: "Can you print it and ship it?",
-    a7: "Please ask us. We can quote you for an acrylic panel or a framed art print in the size and finish you want, and once you're happy with it, we'll print and ship it. We're still setting this up, so it may take a little longer than usual, and shipping outside Japan may not be available.",
+    a7: "In the US, yes: see \"Printed and shipped to you\" below. Outside the US, please ask us first. We can't promise shipping to every country yet.",
     story7: "A photo that's hard to hang can become art you're proud to show. And you can choose the one you'll leave behind. That's why I started this.",
     story6: "The idea came from this piece: my own face, done ukiyo-e style. I put it in a black frame I happened to have, and it looked like a memorial photo. But once it was on the wall, it wasn't scary at all. Why not a memorial portrait like this? Memorial photos had always unsettled me, and I thought this could change that.",
     q8: "Can it be used at a funeral?",
@@ -180,7 +189,17 @@ const T = {
     t_3: "Can't find our email? Please check your spam folder.",
     back: "← Home",
     price: "US$24",
-    price_note: "Launch price for the first 100 orders (Japan and overseas combined). US$39 from order 101.",
+    price_note: "Launch price for our first 100 overseas orders. US$39 from order 101.",
+    pr_h: "Printed and shipped to you (US only)",
+    pr_lead: "We can print your portrait and ship it to a US address, ready to hang. US shipping is included, and you get the image file too. It's printed and shipped from within the US, so there are no import duties.",
+    pr_1: "Acrylic panel, 12 x 12 in (30 cm), with a hidden floating mount: US$119 launch price (US$149 from order 101)",
+    pr_2: "Framed art print, 12 x 12 in (30 cm), black frame, fine art paper: US$95 launch price (US$119 from order 101)",
+    pr_note: "Launch prices count toward the same first 100 overseas orders as the image file.",
+    pr_proof_h: "Approve before we print",
+    pr_proof: "Before printing, we email you the finished portrait. Until you approve it, the usual promise applies: one free redo, then a full refund. Once you approve it, we print it. After that we can't redo or refund it because of taste, or because colours on paper look a little different from your screen.",
+    pr_damage: "If it arrives damaged, misprinted or not what you ordered, email us photos within 7 days of delivery and we'll reprint and ship it again for free.",
+    pr_time: "Usually delivered 1-2 weeks after you approve the portrait.",
+    pr_soon: "Print orders open soon.",
   },
 };
 const C = window.POP_CONFIG || {};
@@ -192,6 +211,12 @@ function apply() {
   document.documentElement.lang = lang;
   document.querySelectorAll("[data-t]").forEach(el => { el.textContent = t[el.dataset.t] || ""; });
   document.querySelectorAll("[data-setlang]").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.setlang === lang)));
+  document.querySelectorAll("img[data-src-en]").forEach(im => {
+    if (!im.dataset.srcJa) im.dataset.srcJa = im.getAttribute("src");
+    const src = lang === "en" ? im.dataset.srcEn : im.dataset.srcJa;
+    if (im.getAttribute("src") !== src) im.setAttribute("src", src);
+  });
+  document.querySelectorAll("[data-only]").forEach(el => { el.hidden = el.dataset.only !== lang; });
   document.querySelectorAll("#price, [data-price]").forEach(el => { el.textContent = t.price; });
   const pay = document.getElementById("pay");
   if (pay) {
