@@ -6,5 +6,5 @@ window.POP_CONFIG = {
   payLinkPrintAcrylic: "https://buy.stripe.com/3cIaEXfo5bY4eO50DA3gk04",   // Stripe Payment Link, US only, US$119 launch price, then US$149 (collect US shipping address)
   payLinkPrintFrame: "https://buy.stripe.com/28E5kD0tbd286hzaea3gk03",     // Stripe Payment Link, US only, US$95 launch price, then US$119 (collect US shipping address)
   orderEmail: "contact@snapeandco.com",   // receives the customer's photo (owner, 2026-12-03)
-  launched: false
+  launched: true
 };
