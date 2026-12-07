@@ -159,3 +159,7 @@ h2{word-break:auto-phrase}
 .pr-list{margin:16px 0 0;padding-left:1.2em}
 .pr-list li{margin:8px 0;font-weight:700}
 .prints .notice{display:inline-block}
+
+.pr-buy{display:flex;flex-wrap:wrap;gap:14px;margin-top:18px}
+.pr-buy .btn[hidden]{display:none}
+.prints .notice[hidden]{display:none}

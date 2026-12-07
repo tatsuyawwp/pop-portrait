@@ -99,6 +99,7 @@ const T = {
     pr_damage: "届いた商品に破損・印刷の不良・ご注文との違いがあった場合は、お届けから7日以内に写真を添えてご連絡ください。無料で作り直してお送りします。",
     pr_time: "ご承認から、通常1週間以内にお届けします。",
     pr_soon: "印刷のご注文は、まもなく受付を始めます。",
+    pr_btn_jp: "アクリル板を注文する（¥11,800）",
   },
   en: {
     h1: "Memorial portraits,\nas art",
@@ -200,6 +201,8 @@ const T = {
     pr_damage: "If it arrives damaged, misprinted or not what you ordered, email us photos within 7 days of delivery and we'll reprint and ship it again for free.",
     pr_time: "Usually delivered 1-2 weeks after you approve the portrait.",
     pr_soon: "Print orders open soon.",
+    pr_btn_acrylic: "Order the acrylic panel (US$119)",
+    pr_btn_frame: "Order the framed print (US$95)",
   },
 };
 const C = window.POP_CONFIG || {};
@@ -226,6 +229,15 @@ function apply() {
     pay.setAttribute("aria-disabled", String(!open));
     document.getElementById("soon").hidden = !!open;
   }
+  [["pay-print-jp", C.payLinkPrintJPY], ["pay-print-acrylic", C.payLinkPrintAcrylic], ["pay-print-frame", C.payLinkPrintFrame]].forEach(([id, url]) => {
+    const el = document.getElementById(id);
+    if (!el) return;
+    const on = !!(C.launched && url);
+    el.href = on ? url : "#";
+    el.setAttribute("aria-disabled", String(!on));
+  });
+  const prSoon = document.getElementById("pr-soon");
+  if (prSoon) prSoon.hidden = !!C.launched;
   const mail = document.getElementById("mail");
   if (mail) {
     const sid = new URLSearchParams(location.search).get("session_id") || "";
